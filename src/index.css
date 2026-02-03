@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: Elios;
+    src: url('/fonts/Elios-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Helvetica;
+    src: url('/fonts/Helvetica.woff') format('woff');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@theme {
+    --text-md: 0.938rem;
+    --text-h5: 2rem;
+    --text-sm: 0.875rem;
+
+    --font-sans: Helvetica, sans-serif;
+
+    --color-storms-mountain: #8e9291;
+    --color-traffic-white: #f1f0ea;
+    --color-shadows: #6c6e6b;
+    --color-freshwater-marsh: #505544;
+
+    --font-elios: Elios, system-ui;
+}
+
+@layer components {
+    .wrapper {
+        @apply w-full px-8;
+    }
+    .flex-center {
+        @apply flex items-center justify-center;
+    }
+}
