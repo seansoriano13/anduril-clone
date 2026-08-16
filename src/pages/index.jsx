@@ -8,7 +8,7 @@ function Home() {
                     autoPlay
                     loop
                     className='h-full object-cover'
-                    src='https://cdn.sanity.io/files/61nocsj5/production/c49241df7fc010216d92b6fae03f4c05882344be.mp4'
+                    src='https://cdn.sanity.io/files/61nocsj5/production/0521ac63b49c86418ee3e858508b311f021b7dd1.mp4'
                 ></video>
             </section>
 
